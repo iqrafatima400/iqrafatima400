@@ -1,16 +1,31 @@
-## Hi there 👋
+ # Hi, I'm Iqra Fatima 👋
 
-<!--
-**iqrafatima400/iqrafatima400** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- Studying Automation & Robotics
+- Learning Python and Web Development
+- Interested in Artificial Intelligence and Machine Learning
+- Building projects to improve my programming skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ My Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+## 🌱 Currently Learning
+- Python Programming
+- HTML and CSS
+- Git and GitHub
+
+## 🎯 Future Goals
+- Data Structures and Algorithms
+- Artificial Intelligence and Machine Learning
+- Full Stack Development
+
+## 📂 My Projects
+- My First Project — Python Practice
+
+## ✨ My Motto
+Learn, Build, Improve.
+
+Thanks for visiting my profile! 🚀
